@@ -4,4 +4,6 @@
 
 ![Схема работы системы поиска плагиата PlagiarismDetection](http://i.piccy.info/i9/a8dbdd89f3fd49548986248ec633e491/1500046806/38359/1162169/Detalna_skhema.jpg)
 
-Драйвер для языка C# для работы с данной СУБД версии
+[Драйвер](https://docs.mongodb.com/ecosystem/drivers/csharp/) для языка C# для работы с данной СУБД версии 2.4.3
+
+Вся реализация работы с БД описана в проекте DocumentAdder в классе Types.DataBase.DataBase
