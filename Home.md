@@ -11,3 +11,5 @@
 Другие методы поиска можно найти [здесь](https://www.google.com), многие из них покажутся абсурдными...
 
 В данной работе используется модель поиска плагиата в векторном пространстве, используя метод ранжирования слов [TF*IDF](https://ru.wikipedia.org/wiki/TF-IDF), а для нахождения схожести двух документов используется метод [косинусного сходства](http://akorsa.ru/2017/01/vektornaya-model-i-kosinusnoe-shodstvo-cosine-similarity/)
+
+[Структура системы](https://github.com/alexandrmazur96/PlagiarismDetection/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
